@@ -1,0 +1,18 @@
+---
+description: Каноничный shadcn UI без правок в components/ui
+globs: components/ui/**/*.tsx
+alwaysApply: false
+---
+
+# Shadcn UI: без правок исходников
+
+## Основное правило
+- `components/ui/*` должны совпадать с каноничным кодом из `ui.shadcn.com`.
+- Эти файлы **не правим вручную**.
+- Новые shadcn компоненты **добавлять можно**, но только через CLI и в каноничном виде.
+
+## Как кастомизировать
+- Любые изменения делаем **только через wrapper-компоненты** вне `components/ui`.
+
+## Исключения
+- `components/ui/table.tsx` и `components/ui/tabs.tsx` не менять без отдельной задачи.
